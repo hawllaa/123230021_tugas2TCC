@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f3e8; 
+    color: #3e2a1f;
+    line-height: 1.5;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+header {
+    background-color: #8b5a2b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-weight: 600;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 24px;
+}
+
+.notes-section {
+    background-color: #fef9ef;
+    border-radius: 16px;
+    padding: 8px;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.note-item {
+    background-color: #fff;
+    border: 1px solid #e6d5b8;
+    border-radius: 12px;
+    padding: 16px;
+    transition: box-shadow 0.2s ease;
+}
+
+.note-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.note-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #5a3e1b;
+    margin-bottom: 8px;
+    border-left: 4px solid #c97e3a;
+    padding-left: 12px;
+}
+
+.note-content {
+    color: #4a3724;
+    margin-bottom: 12px;
+    white-space: pre-wrap;
+}
+
+.note-date {
+    font-size: 0.7rem;
+    color: #a77d48;
+    margin-bottom: 12px;
+}
+
+.note-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+    padding: 6px 12px;
+    border-radius: 20px; 
+    transition: background-color 0.2s, color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.edit-btn, .delete-btn {
+    background-color: #f0e5d2;
+    color: #5a3e1b;
+}
+
+.edit-btn:hover {
+    background-color: #e2d2b6;
+    color: #2c5f2d;
+}
+
+.delete-btn:hover {
+    background-color: #e2d2b6;
+    color: #b33;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-card {
+    background-color: #fef9ef;
+    border: 1px solid #e6d5b8;
+    border-radius: 16px;
+    padding: 20px;
+    position: sticky;
+    top: 24px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #d9c6a7;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: white;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #c97e3a;
+    box-shadow: 0 0 0 2px rgba(201, 126, 58, 0.2);
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.btn-save {
+    background-color: #8b5a2b;
+    color: white;
+    padding: 10px 20px;
+    font-weight: 500;
+}
+
+.btn-save:hover {
+    background-color: #6f451f;
+}
+
+.btn-cancel {
+    background-color: #d9c6a7;
+    color: #5a3e1b;
+    padding: 10px 20px;
+}
+
+.btn-cancel:hover {
+    background-color: #c2ab82;
+}
+
+footer {
+    background-color: #f3ede3;
+    text-align: center;
+    padding: 14px;
+    font-size: 0.8rem;
+    color: #7a5a3a;
+    border-top: 1px solid #e6d5b8;
+}
+
+@media (max-width: 768px) {
+    .two-columns {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .form-card {
+        position: static;
+    }
+}
